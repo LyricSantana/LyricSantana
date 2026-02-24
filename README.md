@@ -2,7 +2,7 @@
 
 **I'm a high school sophomore, developer, and roboticist!**
 
-📍 Spokane Valley, WA | 📧 LyricKSantana@gmail.com 
+Spokane Valley, WA | LyricKSantana@gmail.com 
 
 ---
 
@@ -29,7 +29,7 @@ PCB Design, Soldering, Basic Networking, Web Development, Embedded Systems, Game
 
 ---
 
-## 🏆 Leadership & Activities
+## Leadership & Activities
 
 ### **FIRST Robotics Competition (Team 10416)**
 - **Leading robot software developer** for the 2026 season
