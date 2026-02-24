@@ -11,6 +11,7 @@ Spokane Valley, WA | LyricKSantana@gmail.com
 ## About Me
 
 I'm a developer and tech enthusiast with a strong foundation in computer science, cybersecurity, and embedded systems. I enjoy making any project that comes to mind and exploring how technology can solve real-world problems. Currently, I'm leading robot software development for FIRST Robotics Team 10416 and competing in multiple competition-based extracurriculars.
+Learn more about me on my website! https://lyricsantana.github.io/Lyric_OS/
 
 ---
 
