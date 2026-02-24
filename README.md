@@ -1,6 +1,8 @@
 # Hi, I'm Lyric Santana 👋
 
-**I'm a high school sophomore, developer, and roboticist!**
+### She/Her They/Them
+
+**High school sophomore, developer, and roboticist!**
 
 Spokane Valley, WA | LyricKSantana@gmail.com 
 
